@@ -8,7 +8,7 @@ Deadline: 2026-12-03T12:00:00Z (19:00 WIB 3 Dec 2026)
 
 - Repository: https://github.com/udinudin893/u-keen-tapir-59-memory-systems-challenge-beat-the-3eae6ed7
 - Branch: `main`
-- Commit: `40de1bab9985f0b20e4558846731dfa4ba4b37fc`
+- Code commit: `40de1bab9985f0b20e4558846731dfa4ba4b37fc` (main.py, README, LICENSE, owner.json; this file was added in a later docs-only commit, code unchanged)
 - Entrypoint: `main.py` (Python 3.13, standard library only, no network)
 - Licence: MIT. Claim file `.makefun/owner.json` names wallet
   `3D189efmGgTWxjh8QSpDaLuDsLjSBNMKopTteFyvcPyd`.
